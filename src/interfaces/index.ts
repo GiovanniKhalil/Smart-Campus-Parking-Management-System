@@ -1,0 +1,13 @@
+export type { IAccessLogRepository } from './IAccessLogRepository';
+export type { IGateControllerService } from './IGateControllerService';
+export type { INotificationService } from './INotificationService';
+export type { IOccupancySensorService } from './IOccupancySensorService';
+export type { IParkingZoneRepository } from './IParkingZoneRepository';
+export type { IPaymentGateway, PaymentResult } from './IPaymentGateway';
+export type { IPermitRepository } from './IPermitRepository';
+export type { IPermitRequestRepository } from './IPermitRequestRepository';
+export type { IReportRepository } from './IReportRepository';
+export type { IUserRepository } from './IUserRepository';
+export type { IVehicleRepository } from './IVehicleRepository';
+export type { IViolationRepository } from './IViolationRepository';
+export type { IVisitorRepository } from './IVisitorRepository';
